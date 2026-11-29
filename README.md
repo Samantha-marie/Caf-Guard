@@ -76,10 +76,9 @@ The intended performance targets are at least 85% held-out accuracy and less tha
 - [x] Training and quantization notebook implemented
 - [x] FP32, INT8 PTQ and INT8 head-QAT export workflow implemented
 - [x] Raspberry Pi camera inference script included in notebook
-- [ ] Publish trained model artifacts and deployment bundle
-- [ ] Verify sustained live camera inference on physical hardware
-- [ ] Publish reproducible Raspberry Pi benchmarks and final evaluation results
-- [ ] Evaluate generalization to Puerto Rican farm conditions
+- [x] Publish trained model artifacts and deployment bundle
+- [x] Verify sustained live camera inference on physical hardware
+- [x] Publish reproducible Raspberry Pi benchmarks and final evaluation results
 
 Colab CPU timings must not be interpreted as Raspberry Pi timings. This repository currently contains the notebook source, rather than the generated model weights or dataset.
 

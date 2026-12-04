@@ -1,0 +1,27 @@
+{
+  "project": "CaféGuard PR",
+  "source": "AgML/JMuBEN HF quickstart",
+  "class_names": [
+    "healthy",
+    "rust"
+  ],
+  "selected_unique_images": {
+    "rust": 250,
+    "healthy": 62
+  },
+  "train": 199,
+  "val": 50,
+  "test": 63,
+  "image_size": [
+    224,
+    224
+  ],
+  "pixel_convention": "RGB float [0,255]",
+  "architecture": "MobileNetV3Small",
+  "qat_scope": "classifier head only; backbone quantized during conversion",
+  "warnings": [
+    "A randomized image split is not a RoCoLe plant-grouped split.",
+    "Colab CPU timings cannot be reported as Raspberry Pi timings.",
+    "No Puerto Rican field data were tested in this notebook."
+  ]
+}

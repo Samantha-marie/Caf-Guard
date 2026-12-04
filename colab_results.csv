@@ -1,0 +1,2 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,size_mib,colab_cpu_mean_ms,colab_cpu_p95_ms
+FP32,1.0,1.0,1.0,1.0,3.5593490600585938,9.65258358004121,17.754461299978175

@@ -21,6 +21,8 @@ flowchart TD
     I --> J[Raspberry Pi camera inference]
 ```
 
+I used ChatGPT to help with implementing and explaining portions of the work. I reviewed the suggested code and explanations before using them.
+
 ## Features
 
 - MobileNetV3Small with ImageNet transfer learning and selective fine-tuning.

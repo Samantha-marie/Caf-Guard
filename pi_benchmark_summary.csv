@@ -1,0 +1,4 @@
+Model,Test accuracy (%),Model size (MiB),Mean Pi latency (ms),P95 Pi latency (ms),Process RAM (MiB),Timed invocations,Warm-ups,CPU threads,Default delegates,Input,Timing scope,Source
+FP32,100,3.559,4.740,4.794,46.44,100,10,2,Disabled,Synthetic,Invoke only,Final 590 End of Term Presentation slides 8-9
+INT8 PTQ,98.41,1.158,4.197,4.208,41.64,100,10,2,Disabled,Synthetic,Invoke only,Final 590 End of Term Presentation slides 8-9
+INT8 Head-QAT,98.41,1.157,4.498,5.899,41.64,100,10,2,Disabled,Synthetic,Invoke only,Final 590 End of Term Presentation slides 8-9
